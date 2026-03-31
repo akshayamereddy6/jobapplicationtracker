@@ -1,3 +1,0 @@
-SPRING_DATASOURCE_URL=jdbc:mysql://your-db-url
-SPRING_DATASOURCE_USERNAME=your-username
-SPRING_DATASOURCE_PASSWORD=your-password
